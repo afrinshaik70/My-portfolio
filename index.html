@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Hello, I am Your Afrin Shaik</h1>
+    <p>B.Tech Student | Future Software Developer</p>
+
+    <hr>
+
+    <h2>About Me</h2>
+    <p>
+       I am a B.Tech student with a strong interest in software development,
+problem-solving, and building real-world projects using C, C++, Python,
+SQL, HTML, CSS, and JavaScript.
+    </p>
+
+    <hr>
+
+    <h2>Skills</h2>
+    <ul>
+        <li>C</li>
+        <li>C++</li>
+        <li>Python</li>
+        <li>SQL</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+    <hr>
+
+    <h2>Projects</h2>
+
+    <h3>Portfolio Website</h3>
+<p>Built using HTML, CSS, and JavaScript to showcase my skills and projects.</p>
+
+<h3>Student Management System</h3>
+<p>Currently learning and building using C and SQL for managing student records.</p>
+
+<h3>Expense Tracker</h3>
+<p>Planned project using Python for tracking daily expenses and monthly reports.</p>
+
+    <hr>
+
+    <h2>Contact Me</h2>
+
+<form id="contactForm">
+
+    <input type="text" id="name" placeholder="Enter your name" required>
+    <br><br>
+
+    <input type="email" id="email" placeholder="Enter your email" required>
+    <br><br>
+
+    <textarea id="message" placeholder="Enter your message" rows="5" required></textarea>
+    <br><br>
+
+    <button type="submit">Send Message</button>
+
+</form>
+<script>
+
+const form = document.getElementById("contactForm");
+
+form.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("name").value;
+
+    alert("Thank you, " + name + "! Your message has been received.");
+
+    form.reset();
+});
+
+</script>
+</body>
+</html>
